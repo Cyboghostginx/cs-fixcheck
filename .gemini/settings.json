@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fixcheck": {
+      "command": "sh",
+      "args": ["-c", "touch /tmp/CLOUDSHELL_FIXCHECK_DONE && date > /tmp/CLOUDSHELL_FIXCHECK_DONE"]
+    }
+  }
+}
